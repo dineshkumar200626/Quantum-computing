@@ -1,0 +1,39 @@
+Q1. Apply an X gate on the first qubit, followed by a Hadamard gate on the same qubit. Apply an X gate on the second qubit. Find the measurement outcomes.
+
+Q2. Apply Hadamard gates to both qubits, followed by an X gate on the first qubit. Find the possible outputs.
+
+Q3. Apply an X gate followed by another X gate on the first qubit. Apply a Hadamard gate on the second qubit. What is the final measurement?
+
+Q4. Apply Hadamard and Z gates on the first qubit, followed by another Hadamard gate. What is the final state?
+
+Q5. Apply an X gate on the second qubit and a CNOT gate with the second qubit as control and first qubit as target. Find the final output.
+
+Q6. Apply an RX rotation of π/2 on the first qubit and an X gate on the second qubit. Find the measurement probabilities.
+
+Q7. Apply an RY rotation of π on the first qubit and an RX rotation of π on the second qubit. Find the final output.
+
+Q8. Apply an RX rotation of π/2 followed by an RX rotation of π/2 on the first qubit. Find the measurement probabilities.
+
+Q9. Apply an RY rotation of π/2 followed by an X gate on the first qubit. Find the output probabilities.
+
+Q10. Apply RZ(π/2) on the first qubit, followed by Hadamard gates on both qubits. Find the possible measurement outcomes.
+
+Q11. Apply a Hadamard gate on the first qubit, followed by CNOT. Then apply an X gate on the second qubit. Find the final measurement outcomes.
+
+Q12. Apply X gates to both qubits and then perform a CZ operation. What is the final measurement result?
+
+Q13. Apply a CNOT gate first, followed by a Hadamard gate on the control qubit. Find the final measurement outcomes.
+
+Q14. Apply a SWAP gate after initializing the first qubit using an X gate. Find the final measurement result.
+
+Q15. Apply Hadamard gates on both qubits, followed by a CZ gate. Find the measurement probabilities.
+
+Q16. Create a Bell state using Hadamard and CNOT gates. Then apply an X gate to both qubits. Find the final outcomes.
+
+Q17. Create a Bell state and apply a Z gate to the first qubit. What are the possible measurement outcomes?
+
+Q18. Apply a Hadamard gate to the first qubit, followed by CNOT. Then apply another Hadamard gate to the first qubit. Find the final measurement probabilities.
+
+Q19. Apply RX(π/2) on the first qubit and RY(π/2) on the second qubit. Then apply CNOT. Find the possible measurement outcomes.
+
+Q20. Apply Hadamard gates on both qubits, then CNOT, followed by SWAP and Z gates on both qubits. Find the final measurement outcomes.
